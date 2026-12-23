@@ -3,7 +3,7 @@
 Software developer focused on **systems programming** and **front-end development**.  
 Currently building with Python, learning Rust and front-end development.
 
-- 🔭 Working on: [zgndia/glazewm](https://github.com/zgndia/glazewm) (fork) and [zgndia/zebar](https://github.com/zgndia/zebar) (fork)
+- 🔭 Working on: [zgndia/glazewm](https://github.com/zgndia/glazewm) and [zgndia/zebar](https://github.com/zgndia/zebar)
 - 🌱 Learning: Web Development, Rust (Systems programming)
 
 ## Tech Stack
