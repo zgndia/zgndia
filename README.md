@@ -18,8 +18,8 @@ I build Windows desktop utilities, CLI tools, and cross-platform input libraries
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [zgndia/glazefork](https://github.com/zgndia/glazefork) | Windows-first tiling window manager (fork of GlazeWM) with vblank `DwmFlush` animations, native Direct2D borders, dwindle/accordion layouts, scratchpad workspaces, and urgency tracking ([`v3.11.1`](https://github.com/zgndia/glazefork/releases/latest)). | Rust |
-| [zgndia/zefork](https://github.com/zgndia/zefork) | Windows-first desktop taskbar and widget bar (fork of Zebar) with native Windows CPU/NVIDIA GPU metrics, a floating island starter bar, and GlazeFork workspace urgency breathing ([`v3.4.1`](https://github.com/zgndia/zefork/releases/latest)). | Rust, TypeScript |
+| [zgndia/glazefork](https://github.com/zgndia/glazefork) | Windows-first tiling window manager (fork of GlazeWM) with vblank `DwmFlush` animations, native Direct2D borders, dwindle/accordion layouts, scratchpad workspaces, and urgency tracking ([`v3.11.3`](https://github.com/zgndia/glazefork/releases/latest)). | Rust |
+| [zgndia/zefork](https://github.com/zgndia/zefork) | Windows-first desktop taskbar and widget bar (fork of Zebar) with native Windows CPU/NVIDIA GPU metrics, a floating island starter bar, and GlazeFork workspace urgency breathing ([`v3.4.2`](https://github.com/zgndia/zefork/releases/latest)). | Rust, TypeScript |
 | [zgndia/scoop-glazefork](https://github.com/zgndia/scoop-glazefork) | Scoop bucket for installing and updating `glazefork/glazefork` and `glazefork/zefork`. | Scoop |
 | [zgndia/native-inputs](https://github.com/zgndia/native-inputs) | Dependency-free Python 3.10+ package (`native-keyboard-inputs`) for injecting native keyboard and mouse events on Windows, Linux, and macOS. | Python, C |
 | [zgndia/Study-Tracker](https://github.com/zgndia/Study-Tracker) | Installable terminal study tracker (`stdt`) using configurable daily compound growth and per-user JSON storage. | Python |
