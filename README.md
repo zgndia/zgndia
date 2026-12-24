@@ -7,10 +7,10 @@
 
 <p align="center">
   <a href="https://github.com/zgndia/glazewm/releases/latest">
-    <img src="https://img.shields.io/github/v/release/zgndia/glazewm?label=GlazeWM&amp;style=flat&amp;color=5c8dff" alt="GlazeWM latest release">
+    <img src="https://img.shields.io/github/v/release/zgndia/glazewm?label=zgndia%2FGlazeWM&amp;style=flat&amp;color=5c8dff" alt="zgndia/GlazeWM latest release">
   </a>
   <a href="https://github.com/zgndia/zebar/releases/latest">
-    <img src="https://img.shields.io/github/v/release/zgndia/zebar?label=Zebar&amp;style=flat&amp;color=5c8dff" alt="Zebar latest release">
+    <img src="https://img.shields.io/github/v/release/zgndia/zebar?label=zgndia%2FZebar&amp;style=flat&amp;color=5c8dff" alt="zgndia/Zebar latest release">
   </a>
   <a href="https://github.com/zgndia/scoop-glzr">
     <img src="https://img.shields.io/badge/Scoop-glzr-2b3446?style=flat" alt="Scoop bucket glzr">
